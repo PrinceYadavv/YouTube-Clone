@@ -1,0 +1,21 @@
+.sidebar{
+    background-color: #fff;
+    width: 15%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    padding-left: 2%;
+    padding-top:80px;
+}
+.sortcut-links img{
+    width: 30px;
+    margin-right: 10px;
+}
+.sidebar-links{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    cursor: pointer;
+    width: fit-content;
+}   
