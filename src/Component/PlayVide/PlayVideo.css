@@ -1,0 +1,11 @@
+.play-vide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.play-vide video {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 8px;
+}
